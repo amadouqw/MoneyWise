@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise",
+  "description": "Application de gestion des finances personnelles : suivi des revenus et dépenses, catégories personnalisées, graphiques budgétaires, alertes de seuil et exports PDF/Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
